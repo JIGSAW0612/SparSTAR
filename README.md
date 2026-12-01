@@ -5,6 +5,8 @@
   <a href="https://jigsaw0612.github.io/SparSTAR_project_page/">🌐 Project Page</a>
 </p>
 
+<p align="center"><b>AAAI 2027</b></p>
+
 <p align="center">
   Jongbeom Lee<sup>*</sup>, Hyunwoo Yu<sup>*</sup>, Jincheol Yang, Jaemin Choi, Suk-Ju Kang<sup>†</sup><br>
   Sogang University &nbsp;·&nbsp; <sup>*</sup>Equal contribution &nbsp;·&nbsp; <sup>†</sup>Corresponding author
@@ -14,6 +16,7 @@
 
 ## 🔥 News
 
+- **[2026/12]** SparSTAR is accepted to **AAAI 2027**!
 - **[2026/10/13]** Code for 720p and 480p (5 s) text-to-video and image-to-video generation is released!
 
 ## 📚 Overview
@@ -173,11 +176,11 @@ The main implementation of SparSTAR is highlighted with `[SparSTAR]` annotations
 If you find SparSTAR useful for your research and applications, please cite our work using this BibTeX:
 
 ```bibtex
-@article{lee2026sparstar,
-  title   = {SparSTAR: Sparse Attention for SpaceTime AutoRegressive Video Synthesis},
-  author  = {Lee, Jongbeom and Yu, Hyunwoo and Yang, Jincheol and Choi, Jaemin and Kang, Suk-Ju},
-  journal = {arXiv preprint arXiv:2608.10519},
-  year    = {2026}
+@inproceedings{lee2027sparstar,
+  title     = {SparSTAR: Sparse Attention for SpaceTime AutoRegressive Video Synthesis},
+  author    = {Lee, Jongbeom and Yu, Hyunwoo and Yang, Jincheol and Choi, Jaemin and Kang, Suk-Ju},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
 }
 ```
 
