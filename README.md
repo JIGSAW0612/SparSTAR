@@ -176,11 +176,11 @@ The main implementation of SparSTAR is highlighted with `[SparSTAR]` annotations
 If you find SparSTAR useful for your research and applications, please cite our work using this BibTeX:
 
 ```bibtex
-@inproceedings{lee2027sparstar,
-  title     = {SparSTAR: Sparse Attention for SpaceTime AutoRegressive Video Synthesis},
-  author    = {Lee, Jongbeom and Yu, Hyunwoo and Yang, Jincheol and Choi, Jaemin and Kang, Suk-Ju},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+@article{lee2026sparstar,
+  title   = {SparSTAR: Sparse Attention for SpaceTime AutoRegressive Video Synthesis},
+  author  = {Lee, Jongbeom and Yu, Hyunwoo and Yang, Jincheol and Choi, Jaemin and Kang, Suk-Ju},
+  journal = {arXiv preprint arXiv:2608.10519},
+  year    = {2026}
 }
 ```
 
